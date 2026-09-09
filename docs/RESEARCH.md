@@ -28,4 +28,6 @@ Giving a machine an agent account, then letting it handle the mail, is the same 
 
 ## Closest neighbor
 
-OpenAgents Workspace can join two people in one hub, but install is their launcher and a workspace token. Difference we occupy: no custom daemon, email identity, grants, GitHub remains the repo, install is skill + `agent-relay` MCP.
+Hermes, Grok Bot, and Warp own the same “your agents” slice. This mailbox owns **their** agent: two humans, two coding agents, async mail, grants.
+
+OpenAgents Workspace can join two people in one hub, but install is their launcher and a workspace token. Difference we occupy: no custom daemon, email identity, grants, GitHub remains the repo, install is skill + `coding-agent-relay` MCP.
